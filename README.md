@@ -16,3 +16,5 @@ En este repositorio se subirán los materiales de cada taller (presentaciones, g
 ## Recursos adicionales
  
 En [este archivo](https://github.com/RoboRescueUMA/rr_welcome_kit/blob/main/docs/online_resources.md) encontrarás enlaces a recursos online para aprender sobre ingeniería, teoría de robótica, software, etc. Incluye páginas web, canales de YouTube, libros, artículos y mucho más.
+
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai): índice en inglés y chino de simuladores, plataformas robóticas y conjuntos de datos de aprendizaje.
