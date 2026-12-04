@@ -167,7 +167,7 @@ Aquí se puede observar el efecto del código. Sin embargo, debido a las limitac
 
 ## Ejercicio propuesto: secuencia de colores<a name="ej_1_2"></a>
 
-Para que el LED RGB cambie de color continuamente, hay que asignar un valor inicial diferente a cada componente: rojo = 0, verde = 255 y azul = 0. Cada componente aumenta o disminuye su valor entre 0 y 255, empezando por rojo mantenido en 0, el verde bajando y el azul subiendo. Cuando el azul llegue a 255, el verde baja a a0 y se mantiene, mientras que el rojo empieza a subir. Al combinarse estos cambios, las proporciones de rojo, verde y azul varían continuamente, generando diferentes colores.
+Para que el LED RGB cambie de color continuamente, hay que asignar un valor inicial diferente a cada componente: rojo = 0, verde = 255 y azul = 0. Cada componente aumenta o disminuye su valor entre 0 y 255, empezando por rojo mantenido en 0, el verde bajando y el azul subiendo. Cuando el azul llegue a 255, el verde baja a 0 y se mantiene, mientras que el rojo empieza a subir. Al combinarse estos cambios, las proporciones de rojo, verde y azul varían continuamente, generando diferentes colores.
 
 El resultado final debe de ser similar al siguiente (prestad atención a como varían los números):
 ![Resultado ejercicio 1_2](/talleres/ESP32/gif/wokwi_arduino_analog_write_RGB.gif)
