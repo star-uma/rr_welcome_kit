@@ -154,10 +154,9 @@ timerAlarm(temporizador, 1000000, true, 0);
 - `timerBegin(1000000)`: inicializa el temporizador con una frecuencia de 1 MHz. Esto significa que cada pulso del temporizador equivale a 1 microsegundo.
 - `timerAttachInterrupt(temporizador, &interrupcionTemporizador)`: asocia la función interrupcionTemporizador() al temporizador. Esta función se ejecutará automáticamente cuando se produzca la interrupción.
 - `timerAlarm(temporizador, 1000000, true, 0)`: configura la alarma del temporizador. Sus parámetros son:
-  - Primer parámetro: número de pulsos que deben transcurrir antes de generar la interrupción (1.000.000 en este caso).
-  - Segundo parámetro: indica si la alarma debe repetirse automáticamente (true) o ejecutarse una sola vez (false).
-  - Tercer parámetro: número máximo de repeticiones. El valor 0 indica que se repetirá indefinidamente.
-
+  - Segundo parámetro: número de pulsos que deben transcurrir antes de generar la interrupción (1.000.000 en este caso).
+  - Tercer parámetro: indica si la alarma debe repetirse automáticamente (true) o ejecutarse una sola vez (false).
+  - Cuarto parámetro: número por el cual comienza el contador de pulsos del temporizador.
 
 ## Ejercicio propuesto: Generación de PWM mediante temporizadores
 
