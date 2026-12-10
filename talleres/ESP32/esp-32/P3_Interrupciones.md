@@ -173,7 +173,7 @@ Un encoder rotativo es un dispositivo que permite detectar el giro de un eje, as
 
 Ambas salidas generan señales digitales que cambian de estado al girar el encoder. Estas señales están ligeramente desfasadas entre sí (desfase de 90°), lo que se conoce como cuadratura.
 
-![Esquema_encoder](/talleres/ESP32/images/dibujo_encoder_A_B.jpg)
+![Dibujo_encoder](/talleres/ESP32/images/dibujo_encoder_A_B.png)
 ![Esquema_encoder](/talleres/ESP32/images/esquema_encoder_A_B.jpg)
 
 La recomendación es configurar una interrupción para cada una de las señales (CLK y DT). Analizando el desfase entre ambas señales, podemos determinar el sentido de giro del encoder y, en función de este, incrementar o decrementar un contador.
