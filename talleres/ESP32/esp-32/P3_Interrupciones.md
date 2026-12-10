@@ -173,6 +173,7 @@ Un encoder rotativo es un dispositivo que permite detectar el giro de un eje, as
 
 Ambas salidas generan señales digitales que cambian de estado al girar el encoder. Estas señales están ligeramente desfasadas entre sí (desfase de 90°), lo que se conoce como cuadratura.
 
+![Esquema_encoder](/talleres/ESP32/images/dibujo_encoder_A_B.jpg)
 ![Esquema_encoder](/talleres/ESP32/images/esquema_encoder_A_B.jpg)
 
 La recomendación es configurar una interrupción para cada una de las señales (CLK y DT). Analizando el desfase entre ambas señales, podemos determinar el sentido de giro del encoder y, en función de este, incrementar o decrementar un contador.
@@ -180,6 +181,8 @@ La recomendación es configurar una interrupción para cada una de las señales 
 Existen diferentes formas de detectar estos cambios. Una opción sencilla consiste en configurar una interrupción únicamente para el flanco `RISING` de una de las señales (por ejemplo, CLK) y consultar el estado de DT para determinar el sentido de giro. De esta manera, solo procesamos un cambio por cada ciclo de la señal.
 
 Sin embargo, si configuramos las interrupciones con el modo `CHANGE` en ambas señales, detectaremos todos sus cambios de estado. Por cada ciclo completo de las señales obtendremos cuatro interrupciones (dos por cada señal), lo que permite aprovechar toda la resolución del encoder y detectar movimientos más pequeños. Esto resulta especialmente útil cuando necesitamos un control más preciso.
+
+Para leer el estado de las señales se puede utilizar la función `digitalRead(pin)`
 
 En nuestro caso, el simulador Wokwi genera varios cambios de estado incluso con un pequeño giro del encoder, por lo que no necesitamos aprovechar toda esa resolución. No obstante, utilizaremos esta segunda configuración porque nos permite aprender a trabajar con interrupciones en ambos canales y comprender mejor el funcionamiento de las señales en cuadratura.
 
